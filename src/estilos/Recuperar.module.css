@@ -1,0 +1,99 @@
+:root {
+  /* 🌞 Modo claro */
+  --color-base: #e0e0e0;
+  --shadow-light: #ffffff;
+  --shadow-dark: #a3a3a3;
+  --color-text-title: #333;
+  --color-text-subtitle: #0a74da;
+  --color-error: #d9534f;
+  --color-success: #28a745;
+}
+
+[data-theme="dark"] {
+  /* 🌙 Modo oscuro */
+  --color-base: #2b2b2b;
+  --shadow-light: #3a3a3a;
+  --shadow-dark: #1a1a1a;
+  --color-text-title: #f0f0f0;
+  --color-text-subtitle: #4a9cff;
+  --color-error: #ff6b6b;
+  --color-success: #5cd65c;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-base);
+  padding: 24px;
+  transition: background 0.3s ease;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin: 16px 0;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.msgError {
+  color: var(--color-error);
+  font-size: 14px;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.msgOk {
+  color: var(--color-success);
+  font-size: 14px;
+  text-align: center;
+  margin: 8px 0;
+}
+
+.footer {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+  color: var(--color-text-title);
+}
+
+.linkInline {
+  background: none;
+  border: none;
+  color: var(--color-text-subtitle);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.linkInline:hover {
+  color: var(--color-success);
+}
+
+.link {
+  background: none;
+  border: none;
+  color: var(--color-text-subtitle);
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: var(--color-success);
+}

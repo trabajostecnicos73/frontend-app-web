@@ -1,0 +1,108 @@
+/*  Pantalla principal */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: var(--color-base);
+  padding: 16px;
+}
+
+/*  Botón superior (volver atrás) */
+.topButtons {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 480px;
+  margin-bottom: 1rem;
+}
+
+.iconoSolo {
+  width: 48px;
+  height: 48px;
+  border-radius: 25%;
+  padding: 8px;
+  cursor: pointer;
+  background: var(--bg-neumorph);
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: transform 0.2s ease;
+}
+
+/*  Avatar editable estilo neomórfico */
+.avatar {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  width: 120px;
+  height: 120px;
+  margin: 10px auto;
+}
+
+.avatarImg {
+  width: 120px;
+  height: 120px;
+  border-radius: 25%;
+  object-fit: cover;
+  box-shadow: 4px 4px 8px #bebebe,
+              -4px -4px 8px #ffffff;
+}
+
+/*  Icono de lápiz flotante */
+.avatarEditIcon {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  width: 20px;   /* 👈 tamaño del lápiz */
+  height: 20px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  padding: 4px;
+  object-fit: contain;
+}
+
+/*  Título de sección */
+.sectionTitle {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin-bottom: 1rem;
+}
+
+/*  Formulario de edición de perfil */
+.formNeo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.inputNeo {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: none;
+  background: #e0e0e0;
+  box-shadow: inset 4px 4px 8px #bebebe,
+              inset -4px -4px 8px #ffffff;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.inputNeo:focus {
+  outline: none;
+  box-shadow: 4px 4px 8px #bebebe,
+              -4px -4px 8px #ffffff;
+}
+
+/*  Botones de guardar/cancelar cambios */
+.cambios {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}

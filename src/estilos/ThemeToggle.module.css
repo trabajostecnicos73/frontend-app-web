@@ -1,0 +1,21 @@
+.toggle {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  width: clamp(40px, 10vw, 48px);
+  height: clamp(40px, 10vw, 48px);
+  border-radius: 50%;
+  background: var(--color-base);
+  color: var(--color-text);
+  font-size: clamp(18px, 4vw, 20px);
+  border: none;
+  cursor: grab;
+  z-index: 1000;
+
+  box-shadow:
+    4px 4px 8px var(--shadow-dark),
+    -4px -4px 8px var(--shadow-light);
+
+  transition: box-shadow 0.2s ease;
+}
+

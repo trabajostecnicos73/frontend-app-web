@@ -1,0 +1,172 @@
+/* --- Pantalla principal --- */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-base);
+  padding: 16px;
+  transition: background 0.3s ease;
+  flex-direction: column;
+}
+
+/* --- Botones superiores --- */
+.topButtons {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 16px;
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+.iconoSolo {
+  width: 50px;
+  height: 50px;
+  margin-top: -40px;
+  border-radius: 25%;
+  padding: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.iconoSolo:hover {
+  transform: scale(1.1);
+}
+
+/* --- Título neumórfico --- */
+.sectionTitle {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+  color: var(--color-text-title);
+  background: var(--bg-neumorph);
+  padding: 12px 24px;
+  border-radius: 16px;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  display: inline-block;
+}
+
+/* --- Formulario neumórfico --- */
+.formulario {
+  background: var(--bg-neumorph);
+  border-radius: 20px;
+  padding: 2rem 1.5rem;
+  margin-top: 1rem;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.formulario:hover {
+  transform: scale(1.01);
+}
+
+/* --- Recibo neumórfico --- */
+.recibo {
+  background: var(--bg-neumorph);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: inset 4px 4px 8px var(--shadow-dark),
+              inset -4px -4px 8px var(--shadow-light);
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  font-size: 1rem;
+  color: var(--color-text-title);
+}
+
+.recibo p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* --- Contenedor de acciones --- */
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* --- Botón primario (PAGAR) --- */
+.buttonPrimary {
+  border: none;
+  border-radius: 25px;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(145deg, var(--accent-blue), #64b5f6);
+  cursor: pointer;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 140px;
+}
+
+.buttonPrimary:hover {
+  transform: scale(1.05);
+  background: var(--accent-blue-dark);
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+}
+
+.buttonPrimary:active {
+  box-shadow: inset 4px 4px 8px var(--shadow-dark),
+              inset -4px -4px 8px var(--shadow-light);
+}
+
+/* --- Botón secundario (LIMPIAR / GENERAR CUENTA) --- */
+.buttonSecondary {
+  border: none;
+  border-radius: 25px;
+  padding: 0.9rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-title);
+  background: var(--bg-neumorph);
+  cursor: pointer;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: all 0.3s ease;
+  flex: 1;
+  min-width: 140px;
+}
+
+.buttonSecondary:hover {
+  transform: scale(1.05);
+  background: var(--accent-blue);
+  color: #fff;
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+}
+
+.buttonSecondary:active {
+  box-shadow: inset 4px 4px 8px var(--shadow-dark),
+              inset -4px -4px 8px var(--shadow-light);
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .buttonPrimary,
+  .buttonSecondary {
+    width: 100%;
+  }
+}

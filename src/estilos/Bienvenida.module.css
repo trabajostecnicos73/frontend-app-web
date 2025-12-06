@@ -1,0 +1,77 @@
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-base);
+  padding: 24px;
+  position: relative;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-text-title);
+  margin: 8px 0 0;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-text-subtitle);
+  margin-bottom: 24px;
+  text-align: center;
+  letter-spacing: 1.2px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* 🌗 Botón flotante de cambio de tema */
+:global(.toggle) {
+  position: absolute;
+  bottom: 24px;
+  left: 54px;
+  z-index: 10;
+
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--bg-neumorph);
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+
+  /* Ícono por defecto (modo claro) */
+  background-image: url('../assets/icons/theme-light.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 28px;
+
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover neumórfico */
+:global(.toggle:hover) {
+  transform: scale(1.08);
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+}
+
+/* Click (efecto hundido) */
+:global(.toggle:active) {
+  box-shadow: inset 4px 4px 8px var(--shadow-dark),
+              inset -4px -4px 8px var(--shadow-light);
+}
+
+/* 🌙 Ícono en modo oscuro */
+[data-theme="dark"] :global(.toggle) {
+  background-image: url('../assets/icons/theme-dark.png');
+}

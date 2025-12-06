@@ -1,0 +1,56 @@
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.selectField {
+  width: 100%;
+  padding: 14px 16px;
+  padding-right: 40px; /* espacio para la flecha */
+  border-radius: 16px;
+  border: none;
+  background: var(--color-base);
+  font-size: 16px;
+  font-family: inherit;
+  color: var(--color-text-dark);
+
+  box-shadow: 
+    inset 4px 4px 8px var(--shadow-dark),
+    inset -4px -4px 8px var(--shadow-light);
+
+  transition: all 0.2s ease;
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Focus igual al input */
+.selectField:focus {
+  box-shadow: 
+    inset 2px 2px 6px var(--shadow-dark),
+    inset -2px -2px 6px var(--shadow-light);
+}
+
+/* Opciones internas */
+.selectField option {
+  color: var(--color-text-dark);
+  background: var(--color-base);
+  padding: 8px;
+}
+
+/* Placeholder visual */
+.selectField option[value=""] {
+  color: var(--color-text-soft);
+}
+
+/* Flecha personalizada */
+.selectArrow {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  width: 16px;
+  height: 16px;
+  fill: var(--color-text-soft);
+}

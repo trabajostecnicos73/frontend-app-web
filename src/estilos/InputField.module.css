@@ -1,0 +1,44 @@
+:root {
+  /* 🌞 Modo claro */
+  --color-base: #e0e0e0;
+  --shadow-light: #ffffff;
+  --shadow-dark: #a3a3a3;
+  --color-text-dark: #333;
+  --color-text-soft: #666;
+}
+
+[data-theme="dark"] {
+  /* 🌙 Modo oscuro */
+  --color-base: #2b2b2b;
+  --shadow-light: #3a3a3a;
+  --shadow-dark: #1a1a1a;
+  --color-text-dark: #f0f0f0;
+  --color-text-soft: #aaa;
+}
+
+.input {
+  padding: 14px 16px;
+  border-radius: 16px;
+  border: none;
+  background: var(--color-base);
+  font-size: 16px;
+  color: var(--color-text-dark);
+
+  /* ✨ Neumorfismo hundido */
+  box-shadow: 
+    inset 4px 4px 8px var(--shadow-dark),
+    inset -4px -4px 8px var(--shadow-light);
+
+  transition: all 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  box-shadow: 
+    inset 2px 2px 6px var(--shadow-dark),
+    inset -2px -2px 6px var(--shadow-light);
+}
+
+.input::placeholder {
+  color: var(--color-text-soft);
+}

@@ -1,0 +1,71 @@
+.sitioContainer {
+  padding: 2rem;
+  background: var(--color-base);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.3s ease;
+}
+
+.sitioTitulo {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--color-text-title);
+  font-size: 2rem;
+  text-shadow: 1px 1px 2px var(--shadow-light), -1px -1px 2px var(--shadow-dark);
+}
+
+.screen {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  padding: 16px;
+}
+
+.topButtons {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 480px;
+  margin-bottom: 1rem;
+}
+
+.iconoSolo {
+  width: 48px;
+  height: 48px;
+  border-radius: 25%;
+  padding: 8px;
+  cursor: pointer;
+  background: var(--bg-neumorph);
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  transition: transform 0.2s ease;
+}
+
+.iconoSolo:hover {
+  transform: scale(1.05);
+}
+
+.imagenMapa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 720px;
+  margin-top: 1rem;
+}
+
+.mapaEstilo {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+  transition: transform 0.2s ease;
+}
+
+.mapaEstilo:hover {
+  transform: scale(1.01);
+}

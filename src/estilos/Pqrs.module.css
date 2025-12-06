@@ -1,0 +1,142 @@
+/* Pantalla principal */
+.screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-base);
+  padding: 24px;
+  transition: background 0.3s ease;
+  flex-direction: column;
+}
+
+/* Layout de la tarjeta */
+.formulario {
+  background: var(--bg-neumorph);
+  border-radius: 20px;
+  padding: 1rem 1.5rem;
+  width: 95%;
+  max-width: 420px;
+  box-shadow: 8px 8px 16px var(--shadow-dark),
+              -8px -8px 16px var(--shadow-light);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.formulario:hover {
+  transform: scale(1.01);
+}
+
+/* Título de sección */
+.sectionTitle {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+  color: var(--color-text-title);
+  background: var(--bg-neumorph);
+  padding: 12px 24px;
+  border-radius: 16px;
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+  display: inline-block;
+}
+
+/* --- Botones superiores --- */
+.topButtons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 1.5rem;
+}
+
+.iconoSolo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  padding: 6px;
+  cursor: pointer;
+  background: var(--bg-neumorph);
+  box-shadow: 4px 4px 8px var(--shadow-dark),
+              -4px -4px 8px var(--shadow-light);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.iconoSolo:hover {
+  transform: scale(1.1);
+  box-shadow: 6px 6px 12px var(--shadow-dark),
+              -6px -6px 12px var(--shadow-light);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Campo de subida de archivos */
+.fileUpload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.uploadLabel {
+  background: #f0f2f5;
+  color: #333;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.uploadLabel:hover {
+  background: #e0e3e7;
+  transform: scale(1.05);
+}
+
+.uploadInput {
+  display: none; /* ocultamos el input nativo */
+}
+
+.fileName {
+  font-size: 0.9rem;
+  color: #555;
+  font-style: italic;
+}
+
+/* Acciones (botón enviar) */
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.actions button {
+  padding: 0.9rem 1.8rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Ejemplo de variantes */
+.actions .primary {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: #fff;
+  border: none;
+}
+
+.actions .primary:hover {
+  background: linear-gradient(135deg, #0056b3, #00408f);
+  transform: translateY(-2px);
+}
+
